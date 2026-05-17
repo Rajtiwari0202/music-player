@@ -41,7 +41,11 @@ class MusicPlayer:
         pygame.mixer.music.play()
 
         print(f"\nPlaying: {self.songs[self.current_song]}")
-
+    def set_volume(self, volume):
+        if self.audio_available:
+            pygame.mixer.music.set_volume(
+            volume
+            )
     def stop_song(self):
 
         if self.audio_available:
